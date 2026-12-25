@@ -1,14 +1,14 @@
 import os
 
-ENTRY = "Sorry, I was defrosting my conscience when the snacks made their escape."
+ENTRY_TEXT = "Sorry, I was defrosting my conscience when the snacks made their escape."
 
 
-def main():
+def write_entry():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(ENTRY_TEXT)
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
